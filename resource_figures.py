@@ -22,7 +22,9 @@ fig,a=plt.subplots(figsize=(8.2,4.65))
 a.set(xlim=(94.45,100.16),ylim=(93.75,95.34),xlabel='ANI to $P.\\ brasiliense$ CFBP 6617 (%)',ylabel='ANI to $P.\\ jejuense$ 13-115 (%)')
 a.set_yticks([93.8,94,94.2,94.4,94.6,94.8,95,95.2])
 a.grid(alpha=.16);a.set_axisbelow(True)
-a.axhline(95,ls='--',lw=1,color='#566879')
+guide=dict(ls='--',lw=1,color='#697886',zorder=0.9)
+a.axhline(95,**guide)
+a.axvline(95,**guide)
 assert all(a.get_xlim()[0]<x<a.get_xlim()[1] and a.get_ylim()[0]<y<a.get_ylim()[1] for x,y in P.values())
 bg=[p for k,p in P.items() if k not in Q and k!='GCA_040225265.1']
 a.scatter(*zip(*bg),s=21,c='#8096aa',alpha=.56,edgecolors='white',linewidths=.35)
@@ -32,7 +34,6 @@ for k,(x,y) in P.items():
  n=Q.get(k,'PD 7079');c=orange if n=='1639' else teal if k in Q else navy
  a.scatter(x,y,s=72,color=c,edgecolors='white',zorder=4,marker='o' if k in Q else 'D')
  a.annotate(('NCPPB '+n if k in Q else n),(x,y),xytext=offsets[n],textcoords='offset points',fontsize=9,weight='bold',color=c,bbox=dict(fc='white',ec='none',pad=.6,alpha=.92),arrowprops=dict(arrowstyle='-',color=c,lw=.8,shrinkB=5))
-a.text(100.05,95.026,'95% ANI',ha='right',fontsize=9)
 save(fig,'Figure_2')
 A={r['sample_id'].split('_')[1]:r for r in read('assemblies.tsv')}
 assert set(A)==set(Q.values()) and len(A)==7

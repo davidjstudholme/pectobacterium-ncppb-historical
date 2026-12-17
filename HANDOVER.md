@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v19 Word](manuscript/NCPPB_Pectobacterium_v19.docx) · [v19 PDF](manuscript/NCPPB_Pectobacterium_v19.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v20 Word](manuscript/NCPPB_Pectobacterium_v20.docx) · [v20 PDF](manuscript/NCPPB_Pectobacterium_v20.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
-**Next action:** Review v19 and check final publisher metadata for reference 9. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
+**Next action:** Review v20 and check final publisher metadata for reference 9. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v20.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v21.
 
 ## Decisions to preserve
 
@@ -80,3 +80,6 @@ Table 1 prioritises current catalogue names. Historical labels remain in strains
 
 ## Version 19
 Figures 1 and S1 use 1.15 pt branches and superscript T after strain identifiers. Original labels, branch lengths and topology remain archived unchanged. The introduction clarifies the two sunflower exclusions and replaces the ambiguous species boundaries sentence.
+
+## Version 20
+Figure 2 now shows matching 95% ANI guides on both axes. Only the figure and legend were revised from v19. Preserve any separate author edits.
