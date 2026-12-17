@@ -58,3 +58,5 @@ NCPPB 355 and LMG 2407 are historical identifiers for the same strain. Both term
 Run `python resource_figures.py` from the repository root with matplotlib installed. Figure 2 uses [archived GTDB-Tk output](evidence/r232.tsv) and [strain identifiers](strains.tsv). It excludes the outgroup from the queries and checks that all 219 points lie within the axes. Points may overlap. The two sunflower isolates were outside the archived analysis.
 
 Figure S2 and [its numerical data](evidence/assembly_profile.tsv) use the seven assembly records. The longest contig represents the chromosome. Only NCPPB 552 had a separate circular contig, classified by Hybracter as a putative plasmid. No inference of plasmid absence in the original isolates follows from the other six assemblies.
+
+[Candidate holdings comparison](figures/holdings_comparison.pdf) · [Regenerate and check metadata](REPRODUCIBILITY.md#optional-holdings-comparison-figure)

@@ -56,3 +56,5 @@ Limit novelty to lack of known publicly available complete genomes before this p
 
 ## Version 13
 Table S1 records the NCBI comparisons. Interpret the 15 additional protein-coding annotations as a net count difference only. No gene-level recovery claim.
+
+Candidate figure in figures/holdings_comparison.pdf is separate from v13. Live metadata command in REPRODUCIBILITY.md awaits server output. Compare annotation dates before interpreting differences.

@@ -47,3 +47,24 @@ The [NCBI record for LMG 2407](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_
 
 ## Table S1
 [evidence/holdings.tsv](evidence/holdings.tsv) transcribes NCBI Datasets for [NCPPB 355](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052475.1/) and [LMG 2407](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_922014665.1/) on 17 December 2026. Compare Assembly statistics, RefSeq Annotation details and Quality analysis. Annotation releases GCF_062052475.1-RS_2026_10_23 and GCF_922014665.1-RS_2025_03_09 differ. Both CheckM analyses use the Pectobacterium marker set. NCBI ANI comparisons to type assemblies are separate from the archived GTDB analysis. Both taxonomy checks were inconclusive. Subtract LMG totals from NCPPB totals for differences. Neither the length difference nor the annotation counts identify missing genes.
+
+## Optional holdings comparison figure
+Run `python holdings_figure.py` in the same environment from the repository root. See build/holdings_comparison.pdf and .png. This candidate visualises Table S1 and is separate from v13. It uses a common zero baseline for assembly length and N50. No positions or gap lengths are inferred. The coding count difference is a net difference across annotation releases.
+
+For a current metadata check with NCBI Datasets installed, run the following from the repository root. This retrieves summary data only. Keep the archived table unchanged if the live releases differ.
+
+```bash
+mkdir -p build
+datasets summary genome accession GCF_062052475.1 GCF_922014665.1 > build/holdings.json &&
+python3 - <<'PY'
+import json
+with open('build/holdings.json') as f:
+    rows = json.load(f)['reports']
+assert len(rows) == 2 and {r['accession'] for r in rows} == {'GCF_062052475.1','GCF_922014665.1'}
+for r in rows:
+    a = r.get('annotation_info', {})
+    print(r['accession'], a.get('name'), a.get('software_version'), a.get('stats', {}))
+PY
+```
+
+Missing fields are unknown. Aggregate totals alone cannot establish which genes were fragmented.
