@@ -14,26 +14,51 @@ S=read('strains.tsv')
 Q={x['GenBank']:x['NCPPB'] for x in S}
 R={x['assembly']:x for x in read('evidence/r232.tsv')}
 assert len(R)==220
-del R['GCA_026800125.1']
-P={k:(float(v['GCF_016950255.1_ANI']),float(v['GCF_026800125.1_ANI'])) for k,v in R.items()}
+out='GCA_026800125.1'
+full={k:(float(v['GCF_016950255.1_ANI']),float(v['GCF_026800125.1_ANI'])) for k,v in R.items()}
+P={k:v for k,v in full.items() if k!=out}
+assert len(P)==219 and full[out]==(94.19,100)
 assert {k for k,(x,y) in P.items() if y>=95}=={'GCA_062052476.1','GCA_040225265.1'}
-assert set(Q.values())-{Q[k] for k in P if k in Q}=={'1231','1236'}
-fig,a=plt.subplots(figsize=(8.2,4.65))
-a.set(xlim=(94.45,100.16),ylim=(93.75,95.34),xlabel='ANI to $P.\\ brasiliense$ CFBP 6617 (%)',ylabel='ANI to $P.\\ jejuense$ 13-115 (%)')
+sun={r['NCPPB']:float(r['TaxCheck_ANI_pct']) for r in read('evidence/ncbi.tsv') if r['TaxCheck_ANI_pct']!='NA'}
+assert set(sun)==set(Q.values())-{Q[k] for k in P if k in Q}=={'1231','1236'}
+fig,(left,a)=plt.subplots(1,2,figsize=(11,4.95),gridspec_kw={'width_ratios':[1,1.35]})
+fig.subplots_adjust(wspace=.23,left=.067,right=.985,bottom=.16,top=.92)
+purple='#704887'
+types={out:('13-115ᵀ',(37,-4)),'GCA_016950255.1':('CFBP 6617ᵀ',(-57,32)),'GCA_023272715.1':('21LCBS03ᵀ',(16,38))}
+def mark(ax,xy,label,delta,color,marker):
+ ax.scatter(*xy,s=70,color=color,edgecolors='white',linewidths=.8,zorder=4,marker=marker)
+ ax.annotate(label,xy,xytext=delta,textcoords='offset points',fontsize=9,weight='bold',color=color,bbox=dict(fc='white',ec='none',pad=.5,alpha=.95),arrowprops=dict(arrowstyle='-',color=color,lw=.85,shrinkB=5))
+for ax,points,letter in [(left,full,'A'),(a,P,'B')]:
+ ax.text(-.09,1.035,letter,transform=ax.transAxes,weight='bold',fontsize=13)
+ ax.grid(alpha=.15);ax.set_axisbelow(True)
+ for guide in [ax.axhline,ax.axvline]:guide(95,ls='--',lw=1,color='#697886',zorder=.9)
+ ax.scatter(*zip(*points.values()),s=22,c='#8096aa',alpha=.58,edgecolors='white',linewidths=.35)
+ ax.set_xlabel(r'ANI to $P.\ brasiliense$ CFBP 6617ᵀ (%)',labelpad=7)
+left.set_ylabel(r'ANI to $P.\ jejuense$ 13-115ᵀ (%)')
+left.set(xlim=(93.65,100.35),ylim=(93.65,100.35))
+left.set_aspect('equal')
+for k,(label,offset) in types.items():mark(left,full[k],label,offset,purple,'^')
+for k,n in Q.items():
+ if k in P:left.scatter(*P[k],s=36,color=orange if n=='1639' else teal,edgecolor='white',lw=.6,zorder=3)
+left.scatter(*P['GCA_040225265.1'],s=35,color=navy,marker='D',edgecolor='white',lw=.6,zorder=3)
+# Independent one-dimensional display, without assigning a second ANI.
+ins=left.inset_axes([.405,.615,.565,.245])
+ins.set_facecolor('#f1f5f7')
+ins.set(xlim=(0,1),ylim=(0,1),xticks=[],yticks=[])
+for spine in ins.spines.values():spine.set_visible(False)
+for y,n in zip([.62,.19],['1231','1236']):
+ ins.text(.06,y,'NCPPB '+n,fontsize=9,color=teal,weight='bold')
+ ins.text(.95,y,f'{sun[n]:.3f}%',ha='right',fontsize=9)
+a.set(xlim=(94.45,100.18),ylim=(93.75,95.34))
 a.set_yticks([93.8,94,94.2,94.4,94.6,94.8,95,95.2])
-a.grid(alpha=.16);a.set_axisbelow(True)
-guide=dict(ls='--',lw=1,color='#697886',zorder=0.9)
-a.axhline(95,**guide)
-a.axvline(95,**guide)
 assert all(a.get_xlim()[0]<x<a.get_xlim()[1] and a.get_ylim()[0]<y<a.get_ylim()[1] for x,y in P.values())
-bg=[p for k,p in P.items() if k not in Q and k!='GCA_040225265.1']
-a.scatter(*zip(*bg),s=21,c='#8096aa',alpha=.56,edgecolors='white',linewidths=.35)
-offsets={'355':(30,10),'552':(27,-22),'1639':(4,26),'2349':(28,-14),'3074':(18,16),'PD 7079':(59,6)}
-for k,(x,y) in P.items():
+offsets={'355':(30,6),'552':(25,-24),'1639':(5,25),'2349':(26,-17),'3074':(16,15),'PD 7079':(55,8)}
+for k,xy in P.items():
  if k not in Q and k!='GCA_040225265.1':continue
- n=Q.get(k,'PD 7079');c=orange if n=='1639' else teal if k in Q else navy
- a.scatter(x,y,s=72,color=c,edgecolors='white',zorder=4,marker='o' if k in Q else 'D')
- a.annotate(('NCPPB '+n if k in Q else n),(x,y),xytext=offsets[n],textcoords='offset points',fontsize=9,weight='bold',color=c,bbox=dict(fc='white',ec='none',pad=.6,alpha=.92),arrowprops=dict(arrowstyle='-',color=c,lw=.8,shrinkB=5))
+ n=Q.get(k,'PD 7079')
+ mark(a,xy,'NCPPB '+n if k in Q else n,offsets[n],orange if n=='1639' else teal if k in Q else navy,'o' if k in Q else 'D')
+for k,offset in [('GCA_023272715.1',(28,13)),('GCA_016950255.1',(-66,-24))]:
+ mark(a,P[k],types[k][0],offset,purple,'^')
 save(fig,'Figure_2')
 A={r['sample_id'].split('_')[1]:r for r in read('assemblies.tsv')}
 assert set(A)==set(Q.values()) and len(A)==7

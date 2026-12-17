@@ -16,7 +16,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v20** · [Word](manuscript/NCPPB_Pectobacterium_v20.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v20.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v21** · [Word](manuscript/NCPPB_Pectobacterium_v21.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v21.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
@@ -54,9 +54,9 @@ NCPPB 355 and LMG 2407 are historical identifiers for the same strain. Both term
 
 ## Version 3 figures
 
-![ANI to the two type-strain representatives for the 219 ingroup assemblies](figures/Figure_2.png)
+![ANI to the two type-strain representatives for the 220 archived assemblies](figures/Figure_2.png)
 
-Run `python resource_figures.py` from the repository root with matplotlib installed. Figure 2 uses [archived GTDB-Tk output](evidence/r232.tsv) and [strain identifiers](strains.tsv). It excludes the outgroup from the queries and checks that all 219 points lie within the axes. Points may overlap. The two sunflower isolates were outside the archived analysis.
+Run `python resource_figures.py` from the repository root. Panel A includes all 220 [archived queries](evidence/r232.tsv). Its shaded inset separately reports [TaxCheck](evidence/ncbi.tsv) ANI to P. jejuense for NCPPB 1231 and 1236. Panel B expands the 219 ingroup points. Both panels use 95% guides.
 
 Figure S2 and [its numerical data](evidence/assembly_profile.tsv) use the seven assembly records. The longest contig represents the chromosome. Only NCPPB 552 had a separate circular contig, classified by Hybracter as a putative plasmid. No inference of plasmid absence in the original isolates follows from the other six assemblies.
 

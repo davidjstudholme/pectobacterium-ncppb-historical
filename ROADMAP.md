@@ -48,3 +48,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] v18 revised Table 1 and matched the full tree to the Serbian supplementary genome citations.
 - [x] v19 revised tree typography and incorporated the two introduction edits.
 - [x] v20 added paired ANI guides to Figure 2 and revised its legend.
+- [x] v21 shows full archived ANI panel, detailed ingroup view and separately sourced sunflower values. Additional paired data for P. jejuense remain unavailable in the archive.
