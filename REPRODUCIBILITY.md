@@ -49,7 +49,7 @@ The [NCBI record for LMG 2407](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_
 [evidence/holdings.tsv](evidence/holdings.tsv) transcribes NCBI Datasets for [NCPPB 355](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052475.1/) and [LMG 2407](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_922014665.1/) on 17 December 2026. Compare Assembly statistics, RefSeq Annotation details and Quality analysis. Annotation releases GCF_062052475.1-RS_2026_10_23 and GCF_922014665.1-RS_2025_03_09 differ. Both CheckM analyses use the Pectobacterium marker set. NCBI ANI comparisons to type assemblies are separate from the archived GTDB analysis. Both taxonomy checks were inconclusive. Subtract LMG totals from NCPPB totals for differences. Neither the length difference nor the annotation counts identify missing genes.
 
 ## Optional holdings comparison figure
-Run `python holdings_figure.py` in the same environment from the repository root. See build/holdings_comparison.pdf and .png. This candidate visualises Table S1 and is separate from v13. It uses a common zero baseline for assembly length and N50. No positions or gap lengths are inferred. The coding count difference is a net difference across annotation releases.
+Run `python holdings_figure.py` in the same environment from the repository root. See build/holdings_comparison.pdf and .png. This candidate visualises Table S1 and is separate from v14. It uses a common zero baseline for assembly length and N50. No positions or gap lengths are inferred. The coding count difference is a net difference across annotation releases.
 
 For a current metadata check with NCBI Datasets installed, run the following from the repository root. This retrieves summary data only. Keep the archived table unchanged if the live releases differ.
 
@@ -68,3 +68,5 @@ PY
 ```
 
 Missing fields are unknown. Aggregate totals alone cannot establish which genes were fragmented.
+
+The server report supplied on 17 December 2026 matched both RefSeq releases. Table S1 uses annotation_info.stats.gene_counts fields protein_coding, non_coding, pseudogene and total. Both reports specify the same method (best-placed reference protein set and GeneMarkS-2+) but different PGAP versions. The plot checks that the categories sum to total for each record.

@@ -8,6 +8,8 @@ RefSeq annotation date	23 October 2026	9 March 2025
 PGAP version	6.11	6.9
 Total genes	4,346	4,332
 Protein-coding genes	4,184	4,169
+Non-coding genes	104	92
+Pseudogenes	58	71
 CheckM version	1.2.5	1.2.3
 CheckM completeness (%)	98.31	98.31
 CheckM contamination (%)	0.54	0.54
