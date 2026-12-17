@@ -13,11 +13,11 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v4** · [Word](manuscript/NCPPB_Pectobacterium_v4.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v4.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v5** · [Word](manuscript/NCPPB_Pectobacterium_v5.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v5.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
-This working draft covers seven strains accessioned between 1954 and 1979. The archived Serbian study tree includes the five *P. brasiliense* genomes. The two sunflower isolates require separate taxonomic assessment. NCPPB 1380 is outside the study set.
+This working draft covers seven strains accessioned between 1954 and 1979. The archived Serbian study tree includes five strains catalogued as *P. brasiliense*. [TYGS comparisons](evidence/tygs.tsv) group 3074 with *P. brasiliense*, four with proposed ‘*P. nicotianae*’ (552 and 1639 are borderline), and both sunflower isolates with *P. jejuense*. NCPPB 1380 is outside the study set.
 
 ## Supporting material
 
