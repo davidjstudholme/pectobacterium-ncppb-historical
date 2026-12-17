@@ -2,12 +2,12 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v22 Word](manuscript/NCPPB_Pectobacterium_v22.docx) · [v22 PDF](manuscript/NCPPB_Pectobacterium_v22.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Author copy:** Keep manuscript drafts and submission files private. Use the author-edited v22-djs for future revision. Do not commit manuscripts here.
 Version 22 uses the author-edited v18-djs and the Society Other Research template. Preserve the manual edits. Figures 1, 2 and S2 are embedded. Supply Figure S1 separately. Lacy et al. Table 1 and Fig. 2 support a qualitative comparison only. Keep FastANI separate from skani. The archived FastANI source is davidjstudholme/pectobacterium-from-pepper, 12_fastani/pectobacterium_ANI_matrix.csv (blob fa8f145ae96cfcbd596f5749a3613dc87779a1b0). The DOI list omits web-only references.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
-**Next action:** Review v22 and check final publisher metadata for reference 1. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
+**Next action:** Check final publisher metadata for reference 1. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
 **TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v22.
 

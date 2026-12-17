@@ -16,7 +16,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v22** · [Word](manuscript/NCPPB_Pectobacterium_v22.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v22.pdf) · [Outstanding checks](HANDOVER.md)
+- [Project roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
@@ -24,7 +24,7 @@ This working draft covers seven strains accessioned between 1954 and 1979. The p
 
 ## Supporting material
 
-- **Supporting evidence** · [Literature review](LITERATURE.md) · [Archived GTDB-Tk results and ANI](evidence/README.md) · [Table 3](evidence/table3.tsv) · [All drafts](manuscript/)
+- **Supporting evidence** · [Literature review](LITERATURE.md) · [Archived GTDB-Tk results and ANI](evidence/README.md) · [Table 3](evidence/table3.tsv)
 
 ## Interpretation
 
