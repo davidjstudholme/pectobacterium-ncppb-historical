@@ -2,7 +2,7 @@
 
 Updated 17 December 2026 · Access Microbiology · Technical Resource
 
-**Target: submission on 17 December if the evidence and final author review are complete.** Version 3 is a working draft. No submission has been made. See the [handover](HANDOVER.md) for the current starting point.
+**Target: submission on 17 December if the evidence and final author review are complete.** Version 4 is a working draft. No submission has been made. See the [handover](HANDOVER.md) for the current starting point.
 
 ## Completed
 
@@ -16,10 +16,11 @@ Updated 17 December 2026 · Access Microbiology · Technical Resource
 The first two tasks can proceed independently.
 
 - [x] Match all seven numeric labels in the [Exeter project 12037 workbook and QC reports](evidence/exeter_12037.md).
-- [ ] **Server and deposition records.** Match the seven BioSamples to public read runs. Verify platforms, library preparation, read processing, assembly and polishing software versions and equipment funding. Record the evidence and fill in Methods and Data availability.
+- [x] Verify all seven Hybracter manifest rows, assembly environment, trimming reports and Exeter labels. Incorporate Methods into v4.
+- [ ] Confirm run accessions by BioSample and platform, X0106 instrument model and equipment award.
 - [ ] **TYGS report.** Check all seven identifiers, type-strain comparisons, dDDH estimates and confidence intervals. Reconcile the sunflower records and NCPPB 1639 with the available evidence. Record the date and report version. Keep private job links out of Git.
 - [ ] **Evidence review.** Check the deposited NCPPB 552 replicon annotation and the seven catalogue records. Decide whether any remaining taxonomic claim needs independent ANI or GTDB evidence. Qualify unresolved claims.
-- [ ] **Version 4.** Preserve v3. Incorporate verified results, update the abstract and captions, remove resolved editorial prompts and reconcile all tables, accessions and figure references.
+- [ ] **Version 5.** Preserve v4. Incorporate verified results, update the abstract and captions, remove resolved editorial prompts and reconcile all tables, accessions and figure references.
 - [ ] **Submission package.** Check journal instructions and template, full references, reuse attribution, data links, page numbers, figure quality and supplementary files. Render and inspect the final document. Refresh the README and checksums.
 - [ ] **Author sign-off.** Confirm authorship, contributions, funding, acknowledgements, interests, AI and open-access statements. Obtain explicit approval before submitting. Record the submitted version and date once confirmed.
 

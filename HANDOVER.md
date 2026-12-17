@@ -2,11 +2,11 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v3 Word](manuscript/NCPPB_Pectobacterium_v3.docx) · [v3 PDF](manuscript/NCPPB_Pectobacterium_v3.pdf) · [submission checklist](ROADMAP.md). The v3 files were committed at `9c3cc75`. Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v4 Word](manuscript/NCPPB_Pectobacterium_v4.docx) · [v4 PDF](manuscript/NCPPB_Pectobacterium_v4.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
-**Next action:** [Project 12037 records](evidence/exeter_12037.md) verified for all seven numeric labels. Retrieve the Hybracter input manifest, command, version and preprocessing history. Cross-check the SRA submission by BioSample for both technologies and confirm X0106 instrument and award wording. Use the prepared Methods text for v4 once the input mapping is confirmed.
+**Next action:** Confirm SRA accessions for both technologies, the X0106 instrument model and equipment acknowledgement. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**In parallel:** When the TYGS report becomes available, compare the seven strain labels against the manifest. The submission email alone confirms no taxonomic result. Review the three outstanding v3 editorial prompts covering sequencing, TYGS and the equipment award. Save the next manuscript as v4.
+**In parallel:** When the TYGS report becomes available, compare the seven strain labels against the manifest. The submission email alone confirms no taxonomic result. Review the three outstanding v4 editorial prompts covering sequencing, TYGS and the equipment award. Save the next manuscript as v5.
 
 ## Decisions to preserve
 
