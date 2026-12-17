@@ -3,11 +3,19 @@ Working material for a Technical Resource in Access Microbiology. David J. Studh
 
 ## Project files
 
-- **Manuscript v1** · [Word](manuscript/NCPPB_Pectobacterium_v1.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v1.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v2** · [Word](manuscript/NCPPB_Pectobacterium_v2.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v2.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
 This working draft covers seven strains accessioned between 1954 and 1979. The archived Serbian study tree includes the five *P. brasiliense* genomes. The two sunflower isolates require separate taxonomic assessment. NCPPB 1380 is outside the study set.
+
+## Supporting material
+
+- **Version 2 evidence** · [Literature review](LITERATURE.md) · [Archived GTDB-Tk results and ANI](evidence/README.md) · [Table 3](evidence/table3.tsv) · [All drafts](manuscript/)
+
+## Interpretation
+
+NCPPB 355 and LMG 2407 are historical identifiers for the same strain. The tree retains both genome assemblies to preserve the published dataset. NCPPB 1639 has 95.07% ANI to both type-strain representatives at reported precision. The archived GTDB-Tk screen assigned it to *P. brasiliense*. The two sunflower isolates were absent from the screen.
 
 ## Strains
 
