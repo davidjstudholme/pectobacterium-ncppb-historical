@@ -3,15 +3,15 @@ Working material for a Technical Resource in Access Microbiology. David J. Studh
 
 ## Project files
 
-- **Manuscript v2** · [Word](manuscript/NCPPB_Pectobacterium_v2.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v2.pdf) · [Outstanding checks](HANDOVER.md)
-- **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf)
+- **Manuscript v3** · [Word](manuscript/NCPPB_Pectobacterium_v3.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v3.pdf) · [Outstanding checks](HANDOVER.md)
+- **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
 This working draft covers seven strains accessioned between 1954 and 1979. The archived Serbian study tree includes the five *P. brasiliense* genomes. The two sunflower isolates require separate taxonomic assessment. NCPPB 1380 is outside the study set.
 
 ## Supporting material
 
-- **Version 2 evidence** · [Literature review](LITERATURE.md) · [Archived GTDB-Tk results and ANI](evidence/README.md) · [Table 3](evidence/table3.tsv) · [All drafts](manuscript/)
+- **Supporting evidence** · [Literature review](LITERATURE.md) · [Archived GTDB-Tk results and ANI](evidence/README.md) · [Table 3](evidence/table3.tsv) · [All drafts](manuscript/)
 
 ## Interpretation
 
@@ -38,3 +38,11 @@ NCPPB 355 and LMG 2407 are historical identifiers for the same strain. The tree 
 - strains.tsv transcribes the seven supplied NCPPB records. Each record has the address https://ncppb.fera.co.uk/furtherinfo/ followed by its number. Dashes denote missing dates. Assembly identifiers and assemblies.tsv come from [the assembly catalogue and assembly_runs.tsv](https://github.com/davidjstudholme/assembling-bacterial-genomes). The two genus-only culture records correspond to GenBank P. jejuense.
 - Source material from [Popović Milovanović et al.](https://doi.org/10.1099/mgen.0.001954), [archive](https://doi.org/10.5281/zenodo.25091597), [repository](https://github.com/davidjstudholme/pectobacterium-from-pepper). source.nwk corresponds to 03_workdir/results/trees/pectobacterium_brasiliense_fastree_all.fasttree, labels.txt to 01_genomes/genomes.txt and gtdb.txt to 13_GTDB-Tk/itol_gtdb_colorstrip.txt.
 - Run python tree.py here with Biopython and matplotlib. This redraws an existing tree. Figure_1 collapses subtrees without focal tips at their ancestral nodes. Figure_S1 retains all 220 terminals. Original local support values remain in source.nwk. The plotting code retains branch lengths and omits numeric node labels. No new inference was performed.
+
+## Version 3 figures
+
+![ANI to the two type-strain representatives for the 219 ingroup assemblies](figures/Figure_2.png)
+
+Run `python resource_figures.py` from the repository root with matplotlib installed. Figure 2 uses [archived GTDB-Tk output](evidence/r232.tsv) and [strain identifiers](strains.tsv). It excludes the outgroup from the queries and checks that all 219 points lie within the axes. Points may overlap. The two sunflower isolates were outside the archived analysis.
+
+Figure S2 and [its numerical data](evidence/assembly_profile.tsv) use the seven assembly records. The longest contig represents the chromosome. Only NCPPB 552 had a separate circular contig, classified by Hybracter as a putative plasmid. No inference of plasmid absence in the original isolates follows from the other six assemblies.
