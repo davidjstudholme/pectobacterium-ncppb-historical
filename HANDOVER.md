@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v12 Word](manuscript/NCPPB_Pectobacterium_v12.docx) · [v12 PDF](manuscript/NCPPB_Pectobacterium_v12.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v13 Word](manuscript/NCPPB_Pectobacterium_v13.docx) · [v13 PDF](manuscript/NCPPB_Pectobacterium_v13.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
 **Next action:** Confirm applicability of the equipment award. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v13.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v14.
 
 ## Decisions to preserve
 
@@ -53,3 +53,6 @@ Lead with the agricultural importance and sampling of P. brasiliense and relativ
 
 ## Version 12
 Limit novelty to lack of known publicly available complete genomes before this project. Earlier sequencing and drafts are compatible with this statement. See REPRODUCIBILITY.md for the cross-collection comparison. Neither direct pairwise ANI nor a whole-chromosome SNP count was calculated.
+
+## Version 13
+Table S1 records the NCBI comparisons. Interpret the 15 additional protein-coding annotations as a net count difference only. No gene-level recovery claim.

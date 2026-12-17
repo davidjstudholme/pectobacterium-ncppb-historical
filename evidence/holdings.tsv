@@ -1,0 +1,15 @@
+Metric	NCPPB 355	LMG 2407
+RefSeq assembly	GCF_062052475.1	GCF_922014665.1
+Assembly length (bp)	4,787,789	4,725,162
+Contig count	1	131
+Contig N50 (bp)	4,787,789	133,369
+Contig L50	1	13
+RefSeq annotation date	23 October 2026	9 March 2025
+PGAP version	6.11	6.9
+Total genes	4,346	4,332
+Protein-coding genes	4,184	4,169
+CheckM version	1.2.5	1.2.3
+CheckM completeness (%)	98.31	98.31
+CheckM contamination (%)	0.54	0.54
+ANI to GCA_016950255.1 (%)	95.99	95.98
+ANI to GCA_023272715.1 (%)	97.12	97.10
