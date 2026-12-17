@@ -34,3 +34,4 @@ NCPPB 1380 remains outside this paper. No new sequencing is planned for this sub
 Update this checklist and the [handover](HANDOVER.md) together at each milestone or interruption.
 
 - [x] Version 6 reconciled the NCBI release notices, sunflower TaxCheck results and TYGS report. [NCBI evidence](evidence/ncbi.tsv)
+- [x] Reviewed experimental precedents for all seven collection strains and updated v8. Keep LMG 2435 provisional.
