@@ -4,7 +4,7 @@
 
 **Current draft:** [v3 Word](manuscript/NCPPB_Pectobacterium_v3.docx) · [v3 PDF](manuscript/NCPPB_Pectobacterium_v3.pdf) · [submission checklist](ROADMAP.md). The v3 files were committed at `9c3cc75`. Check main and any newer author-edited copy before continuing. Submission is pending.
 
-**Next action:** When David logs into the Linux server, start with the Exeter delivery reports and Hybracter logs for `PRJNA1423221-pectobacterium/hybracter-hybrid` in the assembly project. Use [strains.tsv](strains.tsv) as the accession list because the BioProject also contains the Serbian genomes. Record missing items individually. Do not infer instrument models or funding from the Xanthomonas project.
+**Next action:** [Project 12037 records](evidence/exeter_12037.md) verified for all seven numeric labels. Retrieve the Hybracter input manifest, command, version and preprocessing history. Cross-check the SRA submission by BioSample for both technologies and confirm X0106 instrument and award wording. Use the prepared Methods text for v4 once the input mapping is confirmed.
 
 **In parallel:** When the TYGS report becomes available, compare the seven strain labels against the manifest. The submission email alone confirms no taxonomic result. Review the three outstanding v3 editorial prompts covering sequencing, TYGS and the equipment award. Save the next manuscript as v4.
 

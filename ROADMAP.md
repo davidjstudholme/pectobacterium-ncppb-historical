@@ -15,7 +15,8 @@ Updated 17 December 2026 · Access Microbiology · Technical Resource
 
 The first two tasks can proceed independently.
 
-- [ ] **Exeter and server records.** Match the seven BioSamples to public read runs. Verify platforms, library preparation, read processing, assembly and polishing software versions and equipment funding. Record the evidence and fill in Methods and Data availability.
+- [x] Match all seven numeric labels in the [Exeter project 12037 workbook and QC reports](evidence/exeter_12037.md).
+- [ ] **Server and deposition records.** Match the seven BioSamples to public read runs. Verify platforms, library preparation, read processing, assembly and polishing software versions and equipment funding. Record the evidence and fill in Methods and Data availability.
 - [ ] **TYGS report.** Check all seven identifiers, type-strain comparisons, dDDH estimates and confidence intervals. Reconcile the sunflower records and NCPPB 1639 with the available evidence. Record the date and report version. Keep private job links out of Git.
 - [ ] **Evidence review.** Check the deposited NCPPB 552 replicon annotation and the seven catalogue records. Decide whether any remaining taxonomic claim needs independent ANI or GTDB evidence. Qualify unresolved claims.
 - [ ] **Version 4.** Preserve v3. Incorporate verified results, update the abstract and captions, remove resolved editorial prompts and reconcile all tables, accessions and figure references.
