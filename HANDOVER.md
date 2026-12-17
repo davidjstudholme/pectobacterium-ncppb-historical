@@ -1,8 +1,25 @@
-# Before submission
-1. Review the completed TYGS report against all seven identities. Add dated methods, type strain comparisons, dDDH estimates and intervals. Address any disagreement with the GenBank labels. Keep the private job URL out of public material.
-2. Confirm platforms, library protocols, read processing, software versions, SRA accessions and equipment award from project records. Verify each strain's original NCPPB notes. No assumption of access to earlier internal Fera reads.
-3. Check the NCPPB 1639 split against TYGS. Do not infer species status from rooting or use GTDB suffixes as formal names. NCPPB 1380 remains outside scope. No sequencing required for this manuscript.
-4. Author to confirm contributions, sole authorship, funding, interests, acknowledgements, AI disclosure and permissions for reuse. Check references, journal template and data availability before submission. No submission has been made.
+# Project handover
+
+## Resume here · 17 December 2026
+
+**Current draft:** [v3 Word](manuscript/NCPPB_Pectobacterium_v3.docx) · [v3 PDF](manuscript/NCPPB_Pectobacterium_v3.pdf) · [submission checklist](ROADMAP.md). The v3 files were committed at `9c3cc75`. Check main and any newer author-edited copy before continuing. Submission is pending.
+
+**Next action:** When David logs into the Linux server, start with the Exeter delivery reports and Hybracter logs for `PRJNA1423221-pectobacterium/hybracter-hybrid` in the assembly project. Use [strains.tsv](strains.tsv) as the accession list because the BioProject also contains the Serbian genomes. Record missing items individually. Do not infer instrument models or funding from the Xanthomonas project.
+
+**In parallel:** When the TYGS report becomes available, compare the seven strain labels against the manifest. The submission email alone confirms no taxonomic result. Review the three outstanding v3 editorial prompts covering sequencing, TYGS and the equipment award. Save the next manuscript as v4.
+
+## Decisions to preserve
+
+- Working author David J. Studholme, University of Exeter, provisionally sole author. PhytoBacExplorer BBSRC BB/W019183/1. The MRC equipment award requires confirmation.
+- The [archived comparisons](evidence/r232.tsv) cover 220 assemblies including one outgroup. The five study genomes in [Table 3](evidence/table3.tsv) exclude sunflower isolates 1231 and 1236. Their GenBank names remain distinct from independent verification.
+- NCPPB 1639 has 95.07% ANI to both type-strain representatives at reported precision, with AF 0.832 and 0.829. Retain the single-outgroup caveat. NCPPB 355 and LMG 2407 represent one historical strain.
+- Keep the [figure sources](README.md), [DOI list](evidence/Zotero_DOIs.txt) and [assembly profile](evidence/assembly_profile.tsv) aligned with manuscript changes. No unpublished Fera reads are assumed available.
+
+## Update at each pause
+
+Record the date, latest draft, completed work, evidence paths, remaining uncertainties and next action here. Tick matching [roadmap](ROADMAP.md) items only after verification. Preserve earlier drafts and keep credentials and private correspondence outside the repository.
+
+## Previous checkpoints
 
 ## Version 2 • 17 December 2026
 

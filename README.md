@@ -1,6 +1,8 @@
 # Seven historical Pectobacterium genomes
 Working material for a Technical Resource in Access Microbiology. David J. Studholme, University of Exeter. BioProject [PRJNA1423221](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1423221).
 
+[Submission roadmap](ROADMAP.md) · [Resume from the handover](HANDOVER.md)
+
 ## Project files
 
 - **Manuscript v3** · [Word](manuscript/NCPPB_Pectobacterium_v3.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v3.pdf) · [Outstanding checks](HANDOVER.md)
