@@ -4,6 +4,8 @@
 
 **Current draft:** [v4 Word](manuscript/NCPPB_Pectobacterium_v4.docx) · [v4 PDF](manuscript/NCPPB_Pectobacterium_v4.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
+**Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
+
 **Next action:** Confirm SRA accessions for both technologies, the X0106 instrument model and equipment acknowledgement. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
 **In parallel:** When the TYGS report becomes available, compare the seven strain labels against the manifest. The submission email alone confirms no taxonomic result. Review the three outstanding v4 editorial prompts covering sequencing, TYGS and the equipment award. Save the next manuscript as v5.

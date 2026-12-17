@@ -5,6 +5,12 @@ Working material for a Technical Resource in Access Microbiology. David J. Studh
 
 [Sequencing and assembly evidence](evidence/exeter_12037.md) · [Read pair counts](evidence/trimming.tsv)
 
+## Reproduce the analyses
+
+[Setup, inputs and checks](REPRODUCIBILITY.md) · [Python dependencies](requirements-lock.txt) · [Analysis entry point](reproduce.py)
+
+With the pinned environment installed, run `python reproduce.py`. It checks the archived data, rebuilds three numerical tables and all four figures, and writes verified outputs under `build/`. Use this command to preserve the tracked copies. The individual plotting scripts below write directly into the repository.
+
 ## Project files
 
 - **Manuscript v4** · [Word](manuscript/NCPPB_Pectobacterium_v4.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v4.pdf) · [Outstanding checks](HANDOVER.md)

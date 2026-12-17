@@ -1,0 +1,33 @@
+# Reproducing the manuscript analyses
+
+Start in a fresh checkout. Record the commit with `git rev-parse HEAD`. The tested environment is Linux with Python 3.12. The dependency file pins the direct and transitive packages installed during verification. Installation needs a Python package index or a local wheel cache. The analysis runs offline and requires no credentials, sequencing reads or external databases.
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-lock.txt
+.venv/bin/python -m pip check
+.venv/bin/python reproduce.py
+```
+
+On Windows use `.venv\Scripts\python.exe` for the last three commands. Windows has not been tested. Run Python without optimisation. A successful run prints PASS and the path to a new ignored directory under `build/`. Each run works in a temporary directory, then copies the results out only after the checks pass. Tracked inputs and outputs stay unchanged.
+
+## What is reproduced
+
+| Manuscript evidence | Original or archived inputs | Reproduction and checks |
+|---|---|---|
+| Tables 1 and 2 | strains.tsv and assemblies.tsv | Check seven distinct strains, BioSamples and assembly identifiers. Match the assembly records to [Exeter labels](evidence/exeter_12037.tsv) and check [read-pair arithmetic](evidence/trimming.tsv). The catalogue transcription and Word tables are curated manually. |
+| Table 3 | [Compressed GTDB-Tk R232 summary](inputs/r232_source.tsv.gz) | Extract three representatives for each of 220 queries, validate the label set, and retain five study genomes. The two sunflower genomes are absent. Compare r232.tsv and table3.tsv byte for byte. |
+| Figures 1 and S1 | source.nwk, labels.txt and gtdb.txt | Check tip membership and GTDB labels. Check the NCPPB 1639 split and its original local support, the positions of 355, 2349 and 3074, and the size of the group containing 552. Redraw the overview and full tree. |
+| Figure 2 | Rebuilt R232 table and strain records | Plot 219 ingroup assemblies. Verify the two genomes reaching 95% ANI to the P. jejuense representative, the overlap of 188 assemblies and the displayed ANI and alignment fractions for NCPPB 1639. |
+| Figure S2 | assemblies.tsv and strains.tsv | Recalculate chromosome length range and additional circular sequence length. Check assembly_profile.tsv byte for byte and redraw the panels. |
+
+[Archive attribution](https://doi.org/10.5281/zenodo.25091597) · [Source study repository at retrieval](https://github.com/davidjstudholme/pectobacterium-from-pepper/tree/23bafb22780edcac781c65dc4de84f0a44867cfd) · [Assembly and sequencing provenance](evidence/exeter_12037.md) · [Historical identifiers](LITERATURE.md).
+
+The source tree and classification summary are inherited results. This workflow does not repeat read processing, de novo assembly, PhaME/FastTree inference, GTDB-Tk classification, new pairwise ANI measurements or TYGS. It does not recreate the Word manuscript. Keep new analyses separately versioned and retain their inputs, reference versions, commands, outputs and accession mappings.
+
+## Verification and maintenance
+
+- INPUTS.sha256 protects the archived analysis inputs. SHA256SUMS protects the committed manuscript and figure files. The decompressed summary has its own SHA-256 check.
+- The test compares the generated numerical tables to tracked copies. It checks PDF structure and PNG readability. A PNG byte difference is reported for inspection because fonts and rendering libraries can vary. Figure S1 is a PDF only. Never infer biological equivalence from a file hash alone.
+- When a check fails, inspect the named file, accession or result before changing expectations. Keep the previous manuscript versions. After an intentional change, review the diff, update only affected checksums and expectations, rerun the workflow, and record the change in HANDOVER.md and ROADMAP.md.
+- Before submission, cite the exact reviewed commit, archive the release and verify the archive identifier. No release has been created by this workflow.

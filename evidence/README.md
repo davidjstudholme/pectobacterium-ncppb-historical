@@ -1,6 +1,6 @@
 # Archived ANI and alignment fractions
 
-[Source summary](https://github.com/davidjstudholme/pectobacterium-from-pepper/blob/main/13_GTDB-Tk/gtdbtk_results_retry/gtdbtk.bac120.summary.tsv) from the Serbian study, GTDB-Tk 2.8.0, R232. SHA-256 of the downloaded TSV is 51334b9eefb446baccac88701e6e770e2ec0444d44cbd99ab113b24ba2ec157c.
+[Offline copy](../inputs/r232_source.tsv.gz) · [Reproduction guide](../REPRODUCIBILITY.md) · [Source summary](https://github.com/davidjstudholme/pectobacterium-from-pepper/blob/23bafb22780edcac781c65dc4de84f0a44867cfd/13_GTDB-Tk/gtdbtk_results_retry/gtdbtk.bac120.summary.tsv) from the Serbian study, GTDB-Tk 2.8.0, R232. SHA-256 of the downloaded TSV is 51334b9eefb446baccac88701e6e770e2ec0444d44cbd99ab113b24ba2ec157c.
 
 Run `python evidence/extract.py /path/to/gtdbtk.bac120.summary.tsv` and `python evidence/summary.py` from the repository root with Python 3. The first script combines the closest reference and other related references, preserving the precision of the archived ANI (%) and alignment fraction (0–1). The second verifies membership against labels.txt and extracts Table 3. All 220 records use ani_screen. The 95% comparison is descriptive and does not reproduce the GTDB assignment algorithm.
 
