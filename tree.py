@@ -9,8 +9,8 @@ for c in t.get_terminals():
 assert len(t.get_terminals())==220 and set(names)=={c.name for c in t.get_terminals()}
 t.root_with_outgroup(next(c for c in t.get_terminals() if '026800125' in c.name))
 t.ladderize()
-focus={k for k in names if k.startswith(('GCA_06205247','GCA_055485','GCA_026800125','GCA_000754695'))}
-assert len(focus)==10
+focus={k for k in names if k.startswith(('GCA_06205247','GCA_026800125','GCA_000754695'))}
+assert len(focus)==7
 def group(c):return groups[c.name[:13]]
 print(len(groups),len(names))
 def ids(c):return {x.name for x in c.get_terminals()}
@@ -29,7 +29,7 @@ for full in [False,True]:
  fig,ax=plt.subplots(figsize=(11,len(rows)*.218+1.3));fig.subplots_adjust(.035,.035,.99,.96)
  def draw(c):
   if c in rows:
-   k=c.name; y=c.y; color='#00665c' if k and k.startswith('GCA_06205') else '#9a4010' if k and k.startswith('GCA_05548') else '#263748'
+   k=c.name; y=c.y; color='#00665c' if k and k.startswith('GCA_06205') else '#263748'
    label=(names[k]+'   '+k) if k else str(len(ids(c)))+' other genomes'
    ax.plot([d[c],mx*1.02],[y,y],color='#bccbd2',ls=':',lw=.7)
    ax.text(mx*1.055,y,label,va='center',fontsize=8 if full else 9,color=color,weight='bold' if k in focus else 'normal')
@@ -42,7 +42,7 @@ for full in [False,True]:
  draw(t.root)
  ax.set(xlim=(-mx*.01,mx*2.03),ylim=(len(rows)+2.2,-2));ax.axis('off')
  ax.text(0,-1.15,'Pectobacterium   /   220 genomes',weight='bold',fontsize=14,color='#193853')
- ax.text(0,-.25,'NCPPB in green    •    Serbian isolates in rust    •    A indicates GTDB P. brasiliense_A (r232)    •    Dotted lines align labels',fontsize=9)
+ ax.text(0,-.25,'Study strains in green    •    A indicates GTDB P. brasiliense_A (r232)    •    Dotted lines align labels',fontsize=9)
  ax.plot([0,.01],[len(rows)+1]*2,color='k');ax.text(.012,len(rows)+1,'0.01 substitutions per site',va='center',fontsize=8)
  base='figures/Figure_S1' if full else 'figures/Figure_1'
  fig.savefig(base+'.pdf',bbox_inches='tight')

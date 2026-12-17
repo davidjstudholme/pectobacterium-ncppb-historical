@@ -37,3 +37,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] Version 6 reconciled the NCBI release notices, sunflower TaxCheck results and TYGS report. [NCBI evidence](evidence/ncbi.tsv)
 - [x] Reviewed experimental precedents for all seven collection strains and updated v8. Keep LMG 2435 provisional.
 - [x] Revised the abstract in v10 to explain the historical and taxonomic motivation. Retained provenance in Methods.
+- [x] Reframed v11 around catalogue assignments and genomic diversity. Updated both tree figures and their plotting code.
