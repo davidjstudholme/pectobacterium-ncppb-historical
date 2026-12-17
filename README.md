@@ -15,7 +15,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v14** · [Word](manuscript/NCPPB_Pectobacterium_v14.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v14.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v15** · [Word](manuscript/NCPPB_Pectobacterium_v15.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v15.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
@@ -60,3 +60,5 @@ Run `python resource_figures.py` from the repository root with matplotlib instal
 Figure S2 and [its numerical data](evidence/assembly_profile.tsv) use the seven assembly records. The longest contig represents the chromosome. Only NCPPB 552 had a separate circular contig, classified by Hybracter as a putative plasmid. No inference of plasmid absence in the original isolates follows from the other six assemblies.
 
 [Candidate holdings comparison](figures/holdings_comparison.pdf) · [Regenerate and check metadata](REPRODUCIBILITY.md#optional-holdings-comparison-figure)
+
+**Candidate figure legend.** Assembly continuity and RefSeq annotations for two holdings of the same tomato isolate. Green represents NCPPB 355 and purple represents LMG 2407. Bars show total assembly length and contig N50 on a shared linear scale starting at zero. They do not indicate chromosome positions. Counts are from the PGAP releases listed in Table S1.

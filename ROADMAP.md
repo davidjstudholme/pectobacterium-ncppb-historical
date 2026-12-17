@@ -42,3 +42,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] Added RefSeq comparison of assembly continuity, gene totals, marker completeness and type-genome ANI to v13.
 - [x] Rendered a candidate comparison from Table S1. Server check completed in v14.
 - [x] Verified the three RefSeq categories against both totals and updated Table S1 and the standalone plot in v14.
+- [x] v15 removed headings from embedded and standalone artwork and updated the corresponding legends.

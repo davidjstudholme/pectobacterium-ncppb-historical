@@ -40,9 +40,7 @@ for full in [False,True]:
   for x in c:
    ax.plot([d[c],d[x]],[x.y]*2,color='#354659',lw=.8);draw(x)
  draw(t.root)
- ax.set(xlim=(-mx*.01,mx*2.03),ylim=(len(rows)+2.2,-2));ax.axis('off')
- ax.text(0,-1.15,'Pectobacterium   /   220 genomes',weight='bold',fontsize=14,color='#193853')
- ax.text(0,-.25,'Study strains in green    •    A indicates GTDB P. brasiliense_A (r232)    •    Dotted lines align labels',fontsize=9)
+ ax.set(xlim=(-mx*.01,mx*2.03),ylim=(len(rows)+2.2,.25));ax.axis('off')
  ax.plot([0,.01],[len(rows)+1]*2,color='k');ax.text(.012,len(rows)+1,'0.01 substitutions per site',va='center',fontsize=8)
  base='figures/Figure_S1' if full else 'figures/Figure_1'
  fig.savefig(base+'.pdf',bbox_inches='tight')
