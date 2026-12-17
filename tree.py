@@ -3,6 +3,13 @@ import matplotlib.pyplot as plt
 import csv
 t=Phylo.read('source.nwk','newick')
 names={r[0]:' '.join(r[1:]).strip() for r in csv.reader(open('labels.txt'),delimiter='\t') if r}
+# Display type markers after strain identifiers without changing archived labels.
+names.update({
+ 'GCA_016950255.1': 'CFBP 6617ᵀ P. brasiliense',
+ 'GCA_000754695.1': 'LMG 21371ᵀ',
+ 'GCA_026800125.1': '13-115ᵀ P. jejuense',
+ 'GCA_023272715.1': '21LCBS03ᵀ ‘P. nicotianae’',
+})
 groups={l.split()[0][10:]:l.rstrip().split('\t')[-1] for l in open('gtdb.txt') if l.startswith('CONTAINS==')}
 for c in t.get_terminals():
  c.name=c.name[:13]+'.'+c.name.split('_')[2]
@@ -36,12 +43,12 @@ for full in [False,True]:
    a=sum(group(x).endswith('_A') for x in c.get_terminals())
    if a: ax.text(mx*1.86,y,'A' if a==len(ids(c)) else f'{a}/{len(ids(c))} A',color='#944474',va='center',fontsize=8)
    return
-  ax.plot([d[c]]*2,[c[0].y,c[-1].y],color='#354659',lw=.8)
+  ax.plot([d[c]]*2,[c[0].y,c[-1].y],color='#354659',lw=1.15)
   for x in c:
-   ax.plot([d[c],d[x]],[x.y]*2,color='#354659',lw=.8);draw(x)
+   ax.plot([d[c],d[x]],[x.y]*2,color='#354659',lw=1.15);draw(x)
  draw(t.root)
  ax.set(xlim=(-mx*.01,mx*2.03),ylim=(len(rows)+2.2,.25));ax.axis('off')
  ax.plot([0,.01],[len(rows)+1]*2,color='k');ax.text(.012,len(rows)+1,'0.01 substitutions per site',va='center',fontsize=8)
  base='figures/Figure_S1' if full else 'figures/Figure_1'
  fig.savefig(base+'.pdf',bbox_inches='tight')
- if not full:fig.savefig(base+'.png',dpi=190,bbox_inches='tight')
+ if not full:fig.savefig(base+'.png',dpi=240,bbox_inches='tight')

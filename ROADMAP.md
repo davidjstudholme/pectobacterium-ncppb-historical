@@ -46,3 +46,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] v16 reviewed nomenclature, equipment, article type and interpretation of the two borderline cases. See HANDOVER.md.
 - [x] v17 confirmed the NCPPB 552 plasmid record and reference 9 DOI against the study repository. Publisher issue metadata remains open.
 - [x] v18 revised Table 1 and matched the full tree to the Serbian supplementary genome citations.
+- [x] v19 revised tree typography and incorporated the two introduction edits.
