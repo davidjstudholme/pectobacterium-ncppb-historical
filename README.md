@@ -1,1 +1,32 @@
-# pectobacterium-ncppb-historical
+# Seven historical Pectobacterium genomes
+Working material for a Technical Resource in Access Microbiology. David J. Studholme, University of Exeter. BioProject [PRJNA1423221](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1423221).
+
+## Project files
+
+- **Manuscript v1** · [Word](manuscript/NCPPB_Pectobacterium_v1.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v1.pdf) · [Outstanding checks](HANDOVER.md)
+- **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf)
+- **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
+
+This working draft covers seven strains accessioned between 1954 and 1979. The archived Serbian study tree includes the five *P. brasiliense* genomes. The two sunflower isolates require separate taxonomic assessment. NCPPB 1380 is outside the study set.
+
+## Strains
+
+| NCPPB | Country | Host | Year added | GenBank assembly |
+|---|---|---|---|---|
+| [355](https://ncppb.fera.co.uk/furtherinfo/355) | Tanzania | *Solanum lycopersicum* | 1954 | [GCA_062052475.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052475.1/) |
+| [552](https://ncppb.fera.co.uk/furtherinfo/552) | Israel | *Zea mays* | 1958 | [GCA_062052474.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052474.1/) |
+| [1231](https://ncppb.fera.co.uk/furtherinfo/1231) | Uganda | *Helianthus annuus* | 1962 | [GCA_062053317.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062053317.1/) |
+| [1236](https://ncppb.fera.co.uk/furtherinfo/1236) | Zambia | *Helianthus annuus* | 1962 | [GCA_062053316.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062053316.1/) |
+| [1639](https://ncppb.fera.co.uk/furtherinfo/1639) | Uganda | *Borago officinalis* | 1964 | [GCA_062052476.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052476.1/) |
+| [2349](https://ncppb.fera.co.uk/furtherinfo/2349) | Italy | *Cucurbita pepo* | 1971 | [GCA_062052477.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052477.1/) |
+| [3074](https://ncppb.fera.co.uk/furtherinfo/3074) | USA | *Beta vulgaris* | 1979 | [GCA_062052473.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052473.1/) |
+
+## Phylogenetic context
+
+![Overview of the previously published tree with five NCPPB genomes highlighted in green](figures/Figure_1.png)
+
+## Sources and reproduction
+
+- strains.tsv transcribes the seven supplied NCPPB records. Each record has the address https://ncppb.fera.co.uk/furtherinfo/ followed by its number. Dashes denote missing dates. Assembly identifiers and assemblies.tsv come from [the assembly catalogue and assembly_runs.tsv](https://github.com/davidjstudholme/assembling-bacterial-genomes). The two genus-only culture records correspond to GenBank P. jejuense.
+- Source material from [Popović Milovanović et al.](https://doi.org/10.1099/mgen.0.001954), [archive](https://doi.org/10.5281/zenodo.25091597), [repository](https://github.com/davidjstudholme/pectobacterium-from-pepper). source.nwk corresponds to 03_workdir/results/trees/pectobacterium_brasiliense_fastree_all.fasttree, labels.txt to 01_genomes/genomes.txt and gtdb.txt to 13_GTDB-Tk/itol_gtdb_colorstrip.txt.
+- Run python tree.py here with Biopython and matplotlib. This redraws an existing tree. Figure_1 collapses subtrees without focal tips at their ancestral nodes. Figure_S1 retains all 220 terminals. Original local support values remain in source.nwk. The plotting code retains branch lengths and omits numeric node labels. No new inference was performed.
