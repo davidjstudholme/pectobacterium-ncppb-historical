@@ -44,3 +44,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] Verified the three RefSeq categories against both totals and updated Table S1 and the standalone plot in v14.
 - [x] v15 removed headings from embedded and standalone artwork and updated the corresponding legends.
 - [x] v16 reviewed nomenclature, equipment, article type and interpretation of the two borderline cases. See HANDOVER.md.
+- [x] v17 confirmed the NCPPB 552 plasmid record and reference 9 DOI against the study repository. Publisher issue metadata remains open.

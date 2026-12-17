@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v16 Word](manuscript/NCPPB_Pectobacterium_v16.docx) · [v16 PDF](manuscript/NCPPB_Pectobacterium_v16.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v17 Word](manuscript/NCPPB_Pectobacterium_v17.docx) · [v17 PDF](manuscript/NCPPB_Pectobacterium_v17.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
-**Next action:** Review v16 and verify reference 9 and the NCPPB 552 replicon record. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
+**Next action:** Review v17 and check final publisher metadata for reference 9. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v17.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v18.
 
 ## Decisions to preserve
 
@@ -71,3 +71,6 @@ The [Technical Resource description](https://www.microbiologyresearch.org/articl
 [LPSN](https://lpsn.dsmz.de/species/pectobacterium-nicotianae) lists the name as not validly published. Recheck at submission. GCA_023272715.1 appears in labels.txt and evidence/r232.tsv as a query assigned to P. brasiliense. Keep the reference panels distinct. The abstract now alerts readers to the two borderline assignments. The comparison of holdings is sufficient as Table S1. Avoid inferring gene loss from net counts.
 
 Outstanding checks include reference 9 publication metadata, how the 11,484 bp element is labelled in the NCBI record, final citation formatting, the submission files and author sign-off. Keep the tentative plasmid wording. No submission made.
+
+## Version 17
+[GenBank JCEYSF010000002.1](https://www.ncbi.nlm.nih.gov/nuccore/JCEYSF010000002.1/) designates the small replicon plasmid unnamed1. The [assembly view](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_062052474.1/) lists it alongside chromosome CM203848.1. The deposit label is not functional evidence. [Serbian study README](https://github.com/davidjstudholme/pectobacterium-from-pepper) confirms the article DOI from proof. Final journal issue details unverified.
