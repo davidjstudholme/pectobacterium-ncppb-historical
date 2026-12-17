@@ -1,0 +1,19 @@
+"""Extract historical runs from the SRA Run Selector CSV supplied as argument 1."""
+import csv
+import sys
+from pathlib import Path
+
+with (Path(__file__).resolve().parents[1]/'strains.tsv').open() as source:
+    samples = {r['BioSample']:r['NCPPB'] for r in csv.DictReader(source, delimiter='\t')}
+with open(sys.argv[1], encoding='utf-8-sig') as source:
+    runs = [r for r in csv.DictReader(source) if r['BioSample'] in samples]
+if {r['BioSample'] for r in runs} != set(samples) or len({r['Run'] for r in runs}) != len(runs):
+    raise ValueError('Missing BioSample or duplicate run')
+fields = ['BioSample','BioProject','SRA Study','Experiment','Run','Platform','Instrument','Library Name','Bases']
+out = csv.writer(sys.stdout, delimiter='\t', lineterminator='\n')
+out.writerow(['NCPPB', *fields])
+for r in sorted(runs, key=lambda row: row['Run']):
+    n = samples[r['BioSample']]
+    if r['strain'] != 'NCPPB_'+n or r['BioProject'] != 'PRJNA1423221':
+        raise ValueError(r['Run'])
+    out.writerow([n, *(r[k] for k in fields)])

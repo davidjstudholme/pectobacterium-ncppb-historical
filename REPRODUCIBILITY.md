@@ -38,3 +38,6 @@ The source tree and classification summary are inherited results. This workflow 
 
 ## NCBI submission records
 [evidence/ncbi.tsv](evidence/ncbi.tsv) joins the October 2026 GenBank release notices to strains.tsv by NCPPB number and BioSample. WGS master identifiers are distinct from SRA runs. TaxCheck on 15 October 2026 reported P. jejuense as the best match for both sunflower genomes submitted as P. brasiliense. The email did not specify a type assembly accession. NA indicates no value supplied. These percentages are NCBI results and are separate from GTDB alignment fractions. Private messages are excluded.
+
+## SRA metadata
+From the NCBI Run Selector export for SRP676814, run `python evidence/sra.py SraRunTable.csv > runs.tsv` and compare with [sra.tsv](evidence/sra.tsv). The supplied ten-row snapshot included seven historical PromethION runs and three Serbian Illumina runs excluded by BioSample. Later exports may include additional runs.

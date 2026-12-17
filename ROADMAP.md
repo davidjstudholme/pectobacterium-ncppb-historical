@@ -19,7 +19,8 @@ The first two tasks can proceed independently.
 
 - [x] Match all seven numeric labels in the [Exeter project 12037 workbook and QC reports](evidence/exeter_12037.md).
 - [x] Verify all seven Hybracter manifest rows, assembly environment, trimming reports and Exeter labels. Incorporate Methods into v4.
-- [ ] Confirm run accessions by BioSample and platform, X0106 instrument model and equipment award.
+- [x] Matched seven PromethION runs in SRP676814 to the historical BioSamples and added to v7.
+- [ ] Trace Illumina deposition for Exeter 12037, confirm X0106 model and equipment award.
 - [x] **TYGS report.** Check all seven identifiers, type-strain comparisons, dDDH estimates and confidence intervals. Reconcile the sunflower records and NCPPB 1639 with the available evidence. Record the date and report version. Keep private job links out of Git.
 - [ ] **Evidence review.** Check the deposited NCPPB 552 replicon annotation and the seven catalogue records. Decide whether any remaining taxonomic claim needs independent ANI or GTDB evidence. Qualify unresolved claims.
 - [x] **Version 5.** Added Table 4, revised the abstract and discussion, updated references and archived selected comparisons. Sequencing and equipment prompts remain.

@@ -4,6 +4,7 @@ Working material for a Technical Resource in Access Microbiology. David J. Studh
 [Submission roadmap](ROADMAP.md) · [Resume from the handover](HANDOVER.md)
 
 [Sequencing and assembly evidence](evidence/exeter_12037.md) · [Read pair counts](evidence/trimming.tsv)
+[Nanopore accessions by BioSample](evidence/sra.tsv)
 
 ## Reproduce the analyses
 
@@ -13,7 +14,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v6** · [Word](manuscript/NCPPB_Pectobacterium_v6.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v6.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v7** · [Word](manuscript/NCPPB_Pectobacterium_v7.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v7.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 

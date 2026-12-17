@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v6 Word](manuscript/NCPPB_Pectobacterium_v6.docx) · [v6 PDF](manuscript/NCPPB_Pectobacterium_v6.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v7 Word](manuscript/NCPPB_Pectobacterium_v7.docx) · [v7 PDF](manuscript/NCPPB_Pectobacterium_v7.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
-**Next action:** Confirm SRA accessions for both technologies, the X0106 instrument model and equipment acknowledgement. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
+**Next action:** Confirm Illumina SRA accessions, the X0106 instrument model and equipment acknowledgement. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v7.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v8.
 
 ## Decisions to preserve
 
@@ -35,3 +35,6 @@ For the next session, prioritise the Exeter project and library records, raw rea
 
 ## Version 6
 TaxCheck explains both sunflower names. All seven BioSamples match the release notices. The 20 selected d4 estimates and intervals matched the TYGS PDF. No SRA run IDs in these messages. Search for PRJNA1423221 and SRA or SRR separately.
+
+## Version 7
+All seven PromethION runs matched by BioSample and strain. The only Illumina runs in the export belong to PP1, PP2 and PP5. Check Exeter project 12037 short-read submission status before submission. The instrument field for the Serbian strains cannot confirm the historical run model.
