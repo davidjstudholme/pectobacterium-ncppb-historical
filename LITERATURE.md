@@ -45,3 +45,13 @@ All seven have experimental precedents independent of the Serbian phylogeny. Evi
 - [15] [Lacy et al. 1979, primary paper](https://www.apsnet.org/publications/phytopathology/backissues/Documents/1979Articles/Phyto69n07_757.pdf).
 - [16] [Thomson et al. 1981, primary paper](https://www.apsnet.org/publications/phytopathology/backissues/Documents/1981Articles/Phyto71n10_1037.PDF).
 - [17] [Ngadze et al. 2012](https://doi.org/10.1007/s10658-012-0036-z), [accessible university copy](https://repository.up.ac.za/server/api/core/bitstreams/36ab3c51-becc-43a1-8298-666814e3bd14/content).
+
+## Version 18 genome citation audit
+Earlier numbered notes above retain the numbering of the drafts they describe. Use the v18 DOI list for the revised bibliography.
+
+[Crosswalk](evidence/genome_citations.tsv) from Popović Milovanović et al., Supplementary_Info_Popovic_Milovanovic_19-nov-2026-clean.docx, Table S5 and its own references. All 220 GenBank accession versions matched labels.txt. Figures were checked against their accession labels. The display column records visibility in the two trees only. For the RefSeq representatives in Table 3, use the paired GenBank entries. The last column maps associated papers to v18 when included, regardless of whether a given tip is named in the text. S5 numbers are local to the Serbian supplement. “This study” there refers to the Serbian isolates. A dash means no paper listed in S5. No independent verification of all 220 publication histories is implied.
+
+- LMG 2407, S5 [41], is linked to [Royer et al.](https://doi.org/10.1128/aem.00220-22) through PRJEB49284. See v18 [20]. BF20 and ATCC 39048 have associated studies in v18 [11,12].
+- [PRJNA259701](https://www.ncbi.nlm.nih.gov/bioproject/259701) identifies the Fera LMG 21371 assembly. [Rauwane et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10112200/) used it as a comparator for BD163. Do not credit that paper with producing LMG 21371.
+- The S5 associations for CFBP 8736, 13-115, CFBP 6617, NAK:385, PD 7079 and 21LCBS03 correspond to v18 [4,5,7,7,8,14] respectively. The original tree and its supplements remain credited to [9].
+- No citation in S5 for five third-party tips explicitly labelled in Fig. 1 (Ec-155, NJAU140, 1Aia d, L25F-74 and DM1). Retain provider and accession. Absence of a citation in S5 does not imply unpublished data.
