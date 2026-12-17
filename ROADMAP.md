@@ -31,3 +31,5 @@ The first two tasks can proceed independently.
 NCPPB 1380 remains outside this paper. No new sequencing is planned for this submission. Additional analyses should address a specific unresolved question. Keep the archival analysis separate from any new runs.
 
 Update this checklist and the [handover](HANDOVER.md) together at each milestone or interruption.
+
+- [x] Version 6 reconciled the NCBI release notices, sunflower TaxCheck results and TYGS report. [NCBI evidence](evidence/ncbi.tsv)

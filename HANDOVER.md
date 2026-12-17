@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v5 Word](manuscript/NCPPB_Pectobacterium_v5.docx) · [v5 PDF](manuscript/NCPPB_Pectobacterium_v5.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v6 Word](manuscript/NCPPB_Pectobacterium_v6.docx) · [v6 PDF](manuscript/NCPPB_Pectobacterium_v6.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
 **Next action:** Confirm SRA accessions for both technologies, the X0106 instrument model and equipment acknowledgement. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v6.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v7.
 
 ## Decisions to preserve
 
@@ -32,3 +32,6 @@ The draft incorporates the literature review and 660 archived GTDB reference com
 The author confirmed purchase of genomic DNA from the NCPPB at Fera Science, sequencing by the University of Exeter Sequencing Service and assembly and NCBI deposition by the author. The two new plots use existing data only. Confirm the 11,484 bp replicon annotation against the deposited record before submission. Report assembly recovery separately from biological absence. Pardeshi et al. [8] discuss discrepancies between fragmented and complete genomes.
 
 For the next session, prioritise the Exeter project and library records, raw read accessions, Hybracter version and equipment award. The manuscript retains explicit editorial notes for these items and TYGS. No new GTDB classification or pairwise ANI computation was performed.
+
+## Version 6
+TaxCheck explains both sunflower names. All seven BioSamples match the release notices. The 20 selected d4 estimates and intervals matched the TYGS PDF. No SRA run IDs in these messages. Search for PRJNA1423221 and SRA or SRR separately.
