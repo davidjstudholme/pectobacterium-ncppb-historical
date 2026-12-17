@@ -14,7 +14,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v11** · [Word](manuscript/NCPPB_Pectobacterium_v11.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v11.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v12** · [Word](manuscript/NCPPB_Pectobacterium_v12.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v12.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
@@ -26,7 +26,7 @@ This working draft covers seven strains accessioned between 1954 and 1979. The p
 
 ## Interpretation
 
-NCPPB 355 and LMG 2407 are historical identifiers for the same strain. The tree retains both genome assemblies to preserve the published dataset. NCPPB 1639 has 95.07% ANI to both type-strain representatives at reported precision. The archived GTDB-Tk screen assigned it to *P. brasiliense*. The two sunflower isolates were absent from the screen.
+NCPPB 355 and LMG 2407 are historical identifiers for the same strain. Both terminal branches are zero in the archived tree, supporting the link between the two holdings. The [LMG draft](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_922014665.1/) comprises 131 contigs compared with one circular chromosome for NCPPB 355. NCPPB 1639 has 95.07% ANI to both type-strain representatives at reported precision. The archived GTDB-Tk screen assigned it to *P. brasiliense*. The two sunflower isolates were absent from the screen.
 
 ## Strains
 

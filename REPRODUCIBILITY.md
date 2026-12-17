@@ -41,3 +41,6 @@ The source tree and classification summary are inherited results. This workflow 
 
 ## SRA metadata
 Export the seven BioSamples in strains.tsv together from NCBI SRA Run Selector across SRP676814 and SRP683551. Run `python evidence/sra.py SraRunTable.csv > runs.tsv` and compare with [sra.tsv](evidence/sra.tsv). The script checks the two platforms, projects, layouts, instruments, strain and culture collection numbers. The original single-project export lacks the Illumina runs and should fail.
+
+## Cross-collection comparison in v12
+The [NCBI record for LMG 2407](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_922014665.1/) (BioSample SAMEA11051376, author-supplied screenshot) reports 131 contigs and a contig N50 of 133.4 kb in both assembly columns. The tree uses GenBank GCA_922014665.1. NCPPB 355 (GCA_062052475.1) has one 4,787,789 bp circular chromosome (assemblies.tsv). Verdonck et al. [1] link the strain identifiers. The workflow verifies that the tips form a pair and that both terminal lengths are recorded as 0.0 in source.nwk. The tree supplies no separate support value for this pair. Zero reported length is not a whole-genome variant count.

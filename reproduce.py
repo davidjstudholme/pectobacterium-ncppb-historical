@@ -58,6 +58,8 @@ def audit(work):
     for query,other in [('475','GCA_922014665.1'),('473','GCA_052656135.1'),('477','GCA_016949345.1')]:
         a='GCA_062052'+query+'.1'
         check(leaves(tree.get_path(tips[a])[-2])=={a,other},'Pair changed '+a)
+        if other == "GCA_922014665.1":
+            check(all(tips[x].branch_length == 0.0 for x in (a, other)), "NCPPB 355 / LMG 2407 terminal lengths changed")
     for query,size in [('474',28),('476',219)]:
         parent=tree.get_path(tips['GCA_062052'+query+'.1'])[-2]
         check(len(leaves(parent))==size and 'GCA_000754695.1' in leaves(parent),'Clade size changed '+query)

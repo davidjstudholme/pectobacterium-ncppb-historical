@@ -38,3 +38,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] Reviewed experimental precedents for all seven collection strains and updated v8. Keep LMG 2435 provisional.
 - [x] Revised the abstract in v10 to explain the historical and taxonomic motivation. Retained provenance in Methods.
 - [x] Reframed v11 around catalogue assignments and genomic diversity. Updated both tree figures and their plotting code.
+- [x] v12 distinguishes prior draft data from public complete genomes and checks the two collection holdings against the archived tree.
