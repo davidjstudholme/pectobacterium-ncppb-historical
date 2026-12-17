@@ -21,7 +21,7 @@ The first two tasks can proceed independently.
 - [x] Verify all seven Hybracter manifest rows, assembly environment, trimming reports and Exeter labels. Incorporate Methods into v4.
 - [x] Matched seven PromethION runs in SRP676814 to the historical BioSamples and added to v7.
 - [x] Matched all seven paired NovaSeq X runs under PRJNA1437156 to the PromethION BioSamples and updated v9.
-- [ ] Confirm equipment award applicability.
+- [x] Confirmed both equipment awards against Exeter guidance in v16.
 - [x] **TYGS report.** Check all seven identifiers, type-strain comparisons, dDDH estimates and confidence intervals. Reconcile the sunflower records and NCPPB 1639 with the available evidence. Record the date and report version. Keep private job links out of Git.
 - [ ] **Evidence review.** Check the deposited NCPPB 552 replicon annotation and the seven catalogue records. Decide whether any remaining taxonomic claim needs independent ANI or GTDB evidence. Qualify unresolved claims.
 - [x] **Version 5.** Added Table 4, revised the abstract and discussion, updated references and archived selected comparisons. Sequencing and equipment prompts remain.
@@ -43,3 +43,4 @@ Update this checklist and the [handover](HANDOVER.md) together at each milestone
 - [x] Rendered a candidate comparison from Table S1. Server check completed in v14.
 - [x] Verified the three RefSeq categories against both totals and updated Table S1 and the standalone plot in v14.
 - [x] v15 removed headings from embedded and standalone artwork and updated the corresponding legends.
+- [x] v16 reviewed nomenclature, equipment, article type and interpretation of the two borderline cases. See HANDOVER.md.

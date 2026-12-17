@@ -2,13 +2,13 @@
 
 ## Resume here · 17 December 2026
 
-**Current draft:** [v15 Word](manuscript/NCPPB_Pectobacterium_v15.docx) · [v15 PDF](manuscript/NCPPB_Pectobacterium_v15.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
+**Current draft:** [v16 Word](manuscript/NCPPB_Pectobacterium_v16.docx) · [v16 PDF](manuscript/NCPPB_Pectobacterium_v16.pdf) · [submission checklist](ROADMAP.md). Check main and any newer author-edited copy before continuing. Submission is pending.
 
 **Reproducibility checkpoint, 17 December 2026.** Run [the isolated workflow](REPRODUCIBILITY.md) before a release or after editing analysis inputs. Three numerical tables and three PNGs matched byte for byte in the tested environment. The four PDF figures matched on rasterisation. A test alteration to strains.tsv failed the expected checksum. These checks cover archived outputs, not fresh taxonomic or assembly runs. Keep the manuscript and analysis version history intact.
 
-**Next action:** Confirm applicability of the equipment award. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
+**Next action:** Review v16 and verify reference 9 and the NCPPB 552 replicon record. All seven manifest rows and 14 trimming reports are accounted for in [the assembly evidence](evidence/exeter_12037.md). No need to recover these from the server. The upstream origin of the dtrim suffix is unspecified.
 
-**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v16.
+**TYGS completed on 17 December 2026.** Report footer v444. See Table 4 in v5 and evidence/tygs.tsv. Preserve the distinction between database names and TYGS clusters. Check nomenclatural status of proposed P. nicotianae before submission. Keep private job links out of Git. Save the next revision as v17.
 
 ## Decisions to preserve
 
@@ -64,3 +64,10 @@ Both archived PGAP releases matched the server output. Table S1 and the separate
 
 ## Version 15
 Keep all figure titles and explanatory prose in legends, including future figures. Retain axes, scales and data labels. See README for the standalone comparison legend. Aggregate counts provide neither a gene list nor coordinates. Do not describe 62,627 bp as measured gap length or 15 as a count of missing genes.
+
+## Version 16 review, 17 December 2026
+The [Technical Resource description](https://www.microbiologyresearch.org/article-types) covers significant new genome resources. Retain the resource framing and the distinction between public complete genomes and prior drafts. The [Exeter guidance](https://www.exeter.ac.uk/research/facilities/sequencing/termsandfaqs/) assigns MR/M008924/1 to PromethION and BB/Z515942/1 to NovaSeq X. These are equipment acknowledgements, separate from PhytoBacExplorer.
+
+[LPSN](https://lpsn.dsmz.de/species/pectobacterium-nicotianae) lists the name as not validly published. Recheck at submission. GCA_023272715.1 appears in labels.txt and evidence/r232.tsv as a query assigned to P. brasiliense. Keep the reference panels distinct. The abstract now alerts readers to the two borderline assignments. The comparison of holdings is sufficient as Table S1. Avoid inferring gene loss from net counts.
+
+Outstanding checks include reference 9 publication metadata, how the 11,484 bp element is labelled in the NCBI record, final citation formatting, the submission files and author sign-off. Keep the tentative plasmid wording. No submission made.

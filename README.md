@@ -15,7 +15,7 @@ With the pinned environment installed, run `python reproduce.py`. It checks the 
 
 ## Project files
 
-- **Manuscript v15** · [Word](manuscript/NCPPB_Pectobacterium_v15.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v15.pdf) · [Outstanding checks](HANDOVER.md)
+- **Manuscript v16** · [Word](manuscript/NCPPB_Pectobacterium_v16.docx) · [PDF](manuscript/NCPPB_Pectobacterium_v16.pdf) · [Outstanding checks](HANDOVER.md)
 - **Figures** · [Overview](figures/Figure_1.pdf) · [All 220 genomes](figures/Figure_S1.pdf) · [Type-strain ANI](figures/Figure_2.pdf) · [Assembly profiles](figures/Figure_S2.pdf)
 - **Data** · [Strain provenance](strains.tsv) · [Assembly statistics](assemblies.tsv)
 
